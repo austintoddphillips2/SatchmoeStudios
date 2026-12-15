@@ -3,7 +3,7 @@
   const root = document.documentElement;
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const key = 'studio-page-transition';
-  const routes = new Set(['/', '/mma-empire/', '/romemon/', '/team/', '/other-projects/', '/other-projects/smart-draft/', '/proam-dashboard/']);
+  const routes = new Set(['/', '/mma-empire/', '/papertail-zoo/', '/team/', '/other-projects/', '/other-projects/smart-draft/', '/proam-dashboard/']);
   let navigating = false;
   let pending;
   try {
